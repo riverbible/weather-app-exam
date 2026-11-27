@@ -13,7 +13,7 @@ const WeatherCard = ({ weather }) => {
 
   return (
     <div className='card'>
-      <h2>서울</h2>
+      <h2>{cityName}</h2>
       <div className="img-wrap">
         <img src={iconUrl} alt={description} />
       </div>
